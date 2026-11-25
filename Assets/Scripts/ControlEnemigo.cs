@@ -10,8 +10,12 @@ public class ControlEnemigo : MonoBehaviour
     public Vector2 posicionFinal;
     private Vector2 posicionInicial;
     private Boolean movimientoHaciaArriba = true;
+       
 
-    [SerializeField] private float margenTolerancia = 0.0f;
+    [SerializeField] private float margenTolerancia = 0.5f;
+
+    // [SerializeField] private SpriteRenderer renderizador;
+    private SpriteRenderer renderizador;
 
     private Rigidbody2D fisica;
 
@@ -19,13 +23,15 @@ public class ControlEnemigo : MonoBehaviour
     private void Awake()
     {
         fisica = GetComponent<Rigidbody2D>();
+
+        renderizador = GetComponent<SpriteRenderer>();
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         posicionInicial = fisica.position;
-        
+
     }
 
     private void OnCollisionEnter2D(Collision2D collision)
@@ -51,25 +57,61 @@ public class ControlEnemigo : MonoBehaviour
     {
         Vector2 posicionObjetivo;
 
-        if (velocity <= 0) { return; }
+        if (velocity <= 0)  return;
 
-        if (movimientoHaciaArriba)
-        {
-            posicionObjetivo = posicionFinal;
-        }
-        else
-        {
-            posicionObjetivo = posicionInicial;
-        }
+        
 
+        posicionObjetivo = movimientoHaciaArriba ? posicionFinal : posicionInicial;
+
+         renderizador.flipX = false;
+
+        fisica.MovePosition(Vector2.MoveTowards(fisica.position, posicionObjetivo, velocity * Time.fixedDeltaTime));
 
         if (Vector2.Distance(fisica.position, posicionObjetivo) <= margenTolerancia)
         {
-            movimientoHaciaArriba = !movimientoHaciaArriba; //esto es como cambiar el valor de falso a verdadero con un IF, ya que ponerlo así "!movimientoHaciaArriba" con la exclamacion, invierte el resultado
+            movimientoHaciaArriba = !movimientoHaciaArriba;
+            
 
-            posicionObjetivo = movimientoHaciaArriba ? posicionFinal : posicionInicial;
+            renderizador.flipX = true;
+        }
 
-            fisica.MovePosition(Vector2.MoveTowards(fisica.position, posicionObjetivo, velocity));
+
+        //if (movimientoHaciaArriba)
+        //{
+        //    posicionObjetivo = posicionFinal;
+        //}
+        //else
+        //{
+        //    posicionObjetivo = posicionInicial;
+        //}
+
+
+        //if (Vector2.Distance(fisica.position, posicionObjetivo) <= margenTolerancia)
+        //{
+        //    movimientoHaciaArriba = !movimientoHaciaArriba; //esto es como cambiar el valor de falso a verdadero con un IF, ya que ponerlo así "!movimientoHaciaArriba" con la exclamacion, invierte el resultado
+
+        //    posicionObjetivo = movimientoHaciaArriba ? posicionFinal : posicionInicial;
+
+        //    fisica.MovePosition(Vector2.MoveTowards(fisica.position, posicionObjetivo, velocity));
+        //}
+    }
+
+
+    private void OrientarSprite()
+    {
+        if (renderizador == null) // Si es valor de renderizado es nulo, nos salimos del programa
+        {
+            return;
+        }
+
+        if (fisica.linearVelocity.x > 0) // Si la velocidad lineal del jugador es mayor a cero, significa que se esta moviendo a la derecha, por ende, no activamos el flipeo del sprite
+        {
+            renderizador.flipX = false;
+        }
+
+        if (fisica.linearVelocity.x < 0) // por otro lado, si la velocidad lineal del jugador es menor a cero, significa que se esta moviendo a la izquierda, por ende, SI tenemos que activar el flipeo del sprite
+        {
+            renderizador.flipX = true;
         }
     }
 }
