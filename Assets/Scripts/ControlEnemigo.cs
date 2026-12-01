@@ -24,7 +24,7 @@ public class ControlEnemigo : MonoBehaviour
     {
         fisica = GetComponent<Rigidbody2D>();
 
-        renderizador = GetComponent<SpriteRenderer>();
+        renderizador = GetComponentInChildren<SpriteRenderer>();
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -57,23 +57,42 @@ public class ControlEnemigo : MonoBehaviour
     {
         Vector2 posicionObjetivo;
 
-        if (velocity <= 0)  return;
-
-        
+        if (velocity <= 0)  return;        
 
         posicionObjetivo = movimientoHaciaArriba ? posicionFinal : posicionInicial;
 
-         renderizador.flipX = false;
+        //renderizador.flipX = false;
+
+        Vector2 direccion = (posicionObjetivo - fisica.position).normalized;
+
 
         fisica.MovePosition(Vector2.MoveTowards(fisica.position, posicionObjetivo, velocity * Time.fixedDeltaTime));
+
+
+
+        if (Mathf.Abs(direccion.x) > 0.1f) //Aqui es donde indicamos que, al haber un movimiento significativo hacia la direccion concreta, volteamos el sprite
+        {
+            renderizador.flipX = direccion.x > 0;
+        }
 
         if (Vector2.Distance(fisica.position, posicionObjetivo) <= margenTolerancia)
         {
             movimientoHaciaArriba = !movimientoHaciaArriba;
-            
-
-            renderizador.flipX = true;
         }
+
+        
+
+
+
+
+
+        //if (Vector2.Distance(fisica.position, posicionObjetivo) <= margenTolerancia)
+        //{
+        //    movimientoHaciaArriba = !movimientoHaciaArriba;
+        //    
+        //
+        //    renderizador.flipX = true;
+        //}
 
 
         //if (movimientoHaciaArriba)

@@ -10,9 +10,9 @@ public class ControlPowerUp : MonoBehaviour
     [SerializeField, Range(1, 10)] private int gananciaPuntuación = 2;
     [SerializeField, Range(2, 5)] private int multiplicadorVelocidad = 2;
 
-    
 
-    
+    private ControlHUD hud;
+
 
     private int numColeccionables;
 
@@ -29,8 +29,8 @@ public class ControlPowerUp : MonoBehaviour
             jugador.IncrementoPutuacion(gananciaPuntuación);
             Destroy(gameObject);
 
-           // numColeccionables--;
-            //hud.setPowerUps(numColeccionables);
+            numColeccionables--;
+            hud.setPowerUps(numColeccionables);
             
             
         }

@@ -289,6 +289,7 @@ public class MovimientoPlayer2dSaltoMetodo2 : MonoBehaviour
         vulnerable = false;
         
         salud--;
+        salud--;
 
         hud.setVida(salud);
 

@@ -7,17 +7,24 @@ using UnityEngine;
 public class PlataformaMovil : MonoBehaviour
 {
 
+    [Header("Puntos de recorrido")]
+    
     [SerializeField] private Transform puntoA;
     [SerializeField] private Transform puntoB;
+
+    [Header("Movimiento")]
 
     [SerializeField, Min(0f)] private float velocity;
 
     [SerializeField] private float tolerancia = 0.1f;
+    
 
 
     private Rigidbody2D fisica;
 
     private Boolean haciaB = true;
+
+
 
     private void Awake()
     {
@@ -38,8 +45,9 @@ public class PlataformaMovil : MonoBehaviour
         }
 
 
+        // fisica.position = (Vector2)puntoA.position; //Con esto nos aseguramos al 100% de que la plataforma empiece en el mismo punto que el A, esto se hizo tambien en diseño pero asi nos aseguramos 
 
-        fisica.position = (Vector2)puntoA.position; //Con esto nos aseguramos al 100% de que la plataforma empiece en el mismo punto que el A, esto se hizo tambien en diseño pero asi nos aseguramos 
+        fisica.position = puntoA.position;
     }
 
     // Update is called once per frame
@@ -47,6 +55,8 @@ public class PlataformaMovil : MonoBehaviour
     {
         
     }
+
+    
 
 
     private void FixedUpdate() //llamaremos a las físicas, asi que es necesario implementar el FixedUpdate

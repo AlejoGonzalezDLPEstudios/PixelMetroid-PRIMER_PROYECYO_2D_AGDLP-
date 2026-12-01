@@ -28,9 +28,12 @@ public class ControlHUD : MonoBehaviour
 
     public void setPowerUps(int cantidad)
     {
+
+        
+
         if (powerUpsTxt != null)
         {
-            vidasTxt.text = "Bolutas de energía restantes: " + cantidad;
+            powerUpsTxt.text = "Bolutas de energía restantes: " + cantidad;
         }
     }
 
