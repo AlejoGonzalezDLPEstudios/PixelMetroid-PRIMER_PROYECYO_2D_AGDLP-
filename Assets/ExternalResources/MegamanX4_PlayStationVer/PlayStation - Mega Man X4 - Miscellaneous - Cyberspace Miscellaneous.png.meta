@@ -1,0 +1,3278 @@
+fileFormatVersion: 2
+guid: d5ce28f87f5c4b34fb88943443bea989
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6278372202467841216
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_0
+  - first:
+      213: 1058281491587051965
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_1
+  - first:
+      213: -7651260629602828423
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_2
+  - first:
+      213: 7884613139666242294
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_3
+  - first:
+      213: 5774235542770808582
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_4
+  - first:
+      213: -2667628421488211242
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_5
+  - first:
+      213: 8048654861333311673
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_6
+  - first:
+      213: 3599588807317312272
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_7
+  - first:
+      213: -8020161565410665365
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_8
+  - first:
+      213: 3363334827439922528
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_9
+  - first:
+      213: -6170391593859017245
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_10
+  - first:
+      213: 3849213494595784323
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_11
+  - first:
+      213: -403553540003038369
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_12
+  - first:
+      213: 6548374149725180773
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_13
+  - first:
+      213: 8502118790599482769
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_14
+  - first:
+      213: -8185212576271750523
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_15
+  - first:
+      213: 964501595025985177
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_16
+  - first:
+      213: 5686318087507411045
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_17
+  - first:
+      213: 2367614008905000721
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_18
+  - first:
+      213: -4448860163672373532
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_19
+  - first:
+      213: -2871751057806991264
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_20
+  - first:
+      213: 8874370030269067046
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_21
+  - first:
+      213: -2301342588720949507
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_22
+  - first:
+      213: 7856048373117359150
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_23
+  - first:
+      213: -5115564052094232710
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_24
+  - first:
+      213: 4218897658997943610
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_25
+  - first:
+      213: -8866325470116329146
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_26
+  - first:
+      213: 6822667107701418044
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_27
+  - first:
+      213: 2078766536496037354
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_28
+  - first:
+      213: 1879750051938886926
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_29
+  - first:
+      213: 4961779426476599296
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_30
+  - first:
+      213: -5670176911580735354
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_31
+  - first:
+      213: 3306337764991716234
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_32
+  - first:
+      213: -3355476842922905050
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_33
+  - first:
+      213: -2616191441463739804
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_34
+  - first:
+      213: -6880747201357615997
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_35
+  - first:
+      213: 3174382766716981289
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_36
+  - first:
+      213: -2732316363163874808
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_37
+  - first:
+      213: 5820705471704581725
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_38
+  - first:
+      213: 6504977590196125048
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_39
+  - first:
+      213: -1569550178667074561
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_40
+  - first:
+      213: 3593291379793640928
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_41
+  - first:
+      213: 1421815637135837085
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_42
+  - first:
+      213: -6222905321408416682
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_43
+  - first:
+      213: -2563943105063240725
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_44
+  - first:
+      213: -8300135808901968740
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_45
+  - first:
+      213: 5008107358462694260
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_46
+  - first:
+      213: 7288694890460310069
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_47
+  - first:
+      213: 6669694489730803671
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_48
+  - first:
+      213: 5405457046461088651
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_49
+  - first:
+      213: 4314360231332852125
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_50
+  - first:
+      213: -6651773610454173532
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_51
+  - first:
+      213: 115488071771721582
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_52
+  - first:
+      213: 1662242733016404811
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_53
+  - first:
+      213: 6874651440677807541
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_54
+  - first:
+      213: 6808922501022899581
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_55
+  - first:
+      213: 468563673666484403
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_56
+  - first:
+      213: -267084923177000557
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_57
+  - first:
+      213: 9092212216783155247
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_58
+  - first:
+      213: 6071144002304019178
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_59
+  - first:
+      213: 1922880768812187325
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_60
+  - first:
+      213: 7991906579949901427
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_61
+  - first:
+      213: 7898932678037160742
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_62
+  - first:
+      213: 8176080405322035580
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_63
+  - first:
+      213: 6331909146302379579
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_64
+  - first:
+      213: -5006357912949806492
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_65
+  - first:
+      213: 2575880022372101941
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_66
+  - first:
+      213: 3559928799262611572
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_67
+  - first:
+      213: 5516479529556770442
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_68
+  - first:
+      213: 8460486264608422651
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_69
+  - first:
+      213: 2859147332157863989
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_70
+  - first:
+      213: -5172470773393829281
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_71
+  - first:
+      213: 8798117192788514768
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_72
+  - first:
+      213: -6190815227480164097
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_73
+  - first:
+      213: -9004706478789800436
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_74
+  - first:
+      213: 2440444457805598495
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_75
+  - first:
+      213: -7289308387919324639
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_76
+  - first:
+      213: -6782260111852186444
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_77
+  - first:
+      213: -4188877149732263225
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_78
+  - first:
+      213: -4346458066519051710
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_79
+  - first:
+      213: 821304018121054617
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_80
+  - first:
+      213: -5851752978565241715
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_81
+  - first:
+      213: 1497205005078882482
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_82
+  - first:
+      213: 1484514946109264215
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_83
+  - first:
+      213: -8076052600205326014
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_84
+  - first:
+      213: -8482029958745856217
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_85
+  - first:
+      213: 2172691593000693683
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_86
+  - first:
+      213: -9069889450944675216
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_87
+  - first:
+      213: -3104955332427670662
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_88
+  - first:
+      213: 2109508471540445444
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_89
+  - first:
+      213: -6938527515105933821
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_90
+  - first:
+      213: 1428553092267039471
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_91
+  - first:
+      213: -3671717997226495680
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_92
+  - first:
+      213: 2404037719035143012
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_93
+  - first:
+      213: 1435492018636860638
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_94
+  - first:
+      213: -7768797289643733
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_95
+  - first:
+      213: -7809411678542962519
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_96
+  - first:
+      213: -2349238855089483865
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_97
+  - first:
+      213: 8259465036150200056
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_98
+  - first:
+      213: 8506441339680720636
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_99
+  - first:
+      213: -7559143400970240943
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_100
+  - first:
+      213: 1870593585556213694
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_101
+  - first:
+      213: -858669528763445463
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_102
+  - first:
+      213: 7505476391362030029
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_103
+  - first:
+      213: -8558717707580390917
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_104
+  - first:
+      213: -1130760490801922562
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_105
+  - first:
+      213: -8408276058524528436
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_106
+  - first:
+      213: 4409950256924023975
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_107
+  - first:
+      213: -1240636587409631342
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_108
+  - first:
+      213: 598799846534079901
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_109
+  - first:
+      213: 2270827402556566180
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_110
+  - first:
+      213: -4307084575823717156
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_111
+  - first:
+      213: 7393235808761099550
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_112
+  - first:
+      213: 7263470875416924345
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_113
+  - first:
+      213: -967652227619944879
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_114
+  - first:
+      213: -4037899984175469959
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_115
+  - first:
+      213: 2841263333599365070
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_116
+  - first:
+      213: -8028950050459332889
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_117
+  - first:
+      213: 7686500969512606967
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_118
+  - first:
+      213: -6255319091752362209
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_119
+  - first:
+      213: -1808591899790938681
+    second: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_120
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 26
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 292
+        width: 56
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ba7300fbdbed8a0800000000000000
+      internalID: -6278372202467841216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_1
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 292
+        width: 54
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db1ba6ad865cfae00800000000000000
+      internalID: 1058281491587051965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_2
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 265
+        width: 58
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f7798def241d590800000000000000
+      internalID: -7651260629602828423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_3
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 247
+        width: 75
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa0f2540e5cb6d60800000000000000
+      internalID: 7884613139666242294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_4
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 247
+        width: 87
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607f94802a4322050800000000000000
+      internalID: 5774235542770808582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_5
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 292
+        width: 56
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da8578951eaafad0800000000000000
+      internalID: -2667628421488211242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_6
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 292
+        width: 56
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b03e79e3f092bf60800000000000000
+      internalID: 8048654861333311673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_7
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 292
+        width: 58
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 013de95e2fe44f130800000000000000
+      internalID: 3599588807317312272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_8
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 292
+        width: 58
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6cd4748c89a2b090800000000000000
+      internalID: -8020161565410665365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_9
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 292
+        width: 56
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06d9142b437fcae20800000000000000
+      internalID: 3363334827439922528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_10
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 292
+        width: 56
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e51afa998d5e5aa0800000000000000
+      internalID: -6170391593859017245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_11
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 314
+        width: 10
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e850287472b6530800000000000000
+      internalID: 3849213494595784323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_12
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 314
+        width: 9
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b7448813a466af0800000000000000
+      internalID: -403553540003038369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_13
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 314
+        width: 10
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56358ba289f70ea50800000000000000
+      internalID: 6548374149725180773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_14
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 287
+        width: 66
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19d1bdf6ef79df570800000000000000
+      internalID: 8502118790599482769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_15
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 292
+        width: 57
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a234c6788486e80800000000000000
+      internalID: -8185212576271750523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_16
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 298
+        width: 42
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99e42dc2719926d00800000000000000
+      internalID: 964501595025985177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_17
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 312
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56002c55c2cd9ee40800000000000000
+      internalID: 5686318087507411045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_18
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 319
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 117650e95647bd020800000000000000
+      internalID: 2367614008905000721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_19
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 309
+        width: 47
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e60ce090497242c0800000000000000
+      internalID: -4448860163672373532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_20
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 330
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 060ef0cc0ad7528d0800000000000000
+      internalID: -2871751057806991264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_21
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 311
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f6f8b2688182b70800000000000000
+      internalID: 8874370030269067046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_22
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 325
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df65fcccb1dff00e0800000000000000
+      internalID: -2301342588720949507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_23
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 298
+        width: 10
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2412f94f5a460d60800000000000000
+      internalID: 7856048373117359150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_24
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 320
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a775a29199dd109b0800000000000000
+      internalID: -5115564052094232710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_25
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 296
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3dac4471198c8a30800000000000000
+      internalID: 4218897658997943610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_26
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 259
+        width: 50
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 649c7b2f5fb74f480800000000000000
+      internalID: -8866325470116329146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_27
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 259
+        width: 50
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c38e84f169bfeae50800000000000000
+      internalID: 6822667107701418044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_28
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 259
+        width: 50
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aedb0d2b62349dc10800000000000000
+      internalID: 2078766536496037354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_29
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 259
+        width: 50
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05e65086b6361a10800000000000000
+      internalID: 1879750051938886926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_30
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 197
+        width: 29
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 008aaf88918cbd440800000000000000
+      internalID: 4961779426476599296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_31
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 195
+        width: 32
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 688db9b042c7f41b0800000000000000
+      internalID: -5670176911580735354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_32
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 227
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8b4ac5fda872ed20800000000000000
+      internalID: 3306337764991716234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_33
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 239
+        width: 37
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 622f785e693fe61d0800000000000000
+      internalID: -3355476842922905050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_34
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 216
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46af223cebb61bbd0800000000000000
+      internalID: -2616191441463739804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_35
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 214
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ce0d940eca280a0800000000000000
+      internalID: -6880747201357615997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_36
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 212
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9209947ce4cad0c20800000000000000
+      internalID: 3174382766716981289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_37
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 209
+        width: 19
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a41af7ebcd41ad0800000000000000
+      internalID: -2732316363163874808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_38
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 206
+        width: 21
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56cf1f79cc47c050800000000000000
+      internalID: 5820705471704581725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_39
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 203
+        width: 23
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d348747a2564a50800000000000000
+      internalID: 6504977590196125048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_40
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 200
+        width: 26
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffbe567ad66d73ae0800000000000000
+      internalID: -1569550178667074561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_41
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 205
+        width: 54
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0edb21bc87fedd130800000000000000
+      internalID: 3593291379793640928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_42
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 227
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d97c393f9cd4bb310800000000000000
+      internalID: 1421815637135837085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_43
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 227
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 654309e949cc3a9a0800000000000000
+      internalID: -6222905321408416682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_44
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 227
+        width: 33
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bebb46e845b0b6cd0800000000000000
+      internalID: -2563943105063240725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_45
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 184
+        width: 57
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c06e2357effcc80800000000000000
+      internalID: -8300135808901968740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_46
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 184
+        width: 43
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4735032cb1f508540800000000000000
+      internalID: 5008107358462694260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_47
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 184
+        width: 57
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53a671eb265a62560800000000000000
+      internalID: 7288694890460310069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_48
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 222
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d7e8c40dc38f8c50800000000000000
+      internalID: 6669694489730803671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_49
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 220
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8302fe5b8a040b40800000000000000
+      internalID: 5405457046461088651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_50
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 218
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d91baad95cfafdb30800000000000000
+      internalID: 4314360231332852125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_51
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 205
+        width: 50
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a8bf86d42720b3a0800000000000000
+      internalID: -6651773610454173532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_52
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 208
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f8fb51acb4a9100800000000000000
+      internalID: 115488071771721582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_53
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 208
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b43daef65f8711710800000000000000
+      internalID: 1662242733016404811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_54
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 208
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b56a34df0ba76f50800000000000000
+      internalID: 6874651440677807541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_55
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 208
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d52a080f62e7e50800000000000000
+      internalID: 6808922501022899581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_56
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 208
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b8fa8bbd2ca08600800000000000000
+      internalID: 468563673666484403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_57
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 208
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3912c2d6daf1b4cf0800000000000000
+      internalID: -267084923177000557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_58
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 208
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f20b3dba6d60e2e70800000000000000
+      internalID: 9092212216783155247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_59
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 208
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea0395cd49014450800000000000000
+      internalID: 6071144002304019178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_60
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 208
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbefa721fd17faa10800000000000000
+      internalID: 1922880768812187325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_61
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 208
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376550801b4f8ee60800000000000000
+      internalID: 7991906579949901427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_62
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 208
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 623412b9b65ae9d60800000000000000
+      internalID: 7898932678037160742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_63
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 208
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7170465fc5477170800000000000000
+      internalID: 8176080405322035580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_64
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 205
+        width: 50
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b36766712d57fd750800000000000000
+      internalID: 6331909146302379579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_65
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 208
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46a2924c008d58ab0800000000000000
+      internalID: -5006357912949806492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_66
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 208
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53fa3859b3d5fb320800000000000000
+      internalID: 2575880022372101941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_67
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 208
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4781bb1b168676130800000000000000
+      internalID: 3559928799262611572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_68
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 208
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8ef1f197e87e8c40800000000000000
+      internalID: 5516479529556770442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_69
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 208
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfa7e0d9e6fa96570800000000000000
+      internalID: 8460486264608422651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_70
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 175
+        width: 34
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53876c5a95bbda720800000000000000
+      internalID: 2859147332157863989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_71
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 208
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5255cc8c31b738b0800000000000000
+      internalID: -5172470773393829281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_72
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 203
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d79a60f8f0391a70800000000000000
+      internalID: 8798117192788514768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_73
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 203
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff837f7d95ec51aa0800000000000000
+      internalID: -6190815227480164097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_74
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 193
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0e4311aa2bd80380800000000000000
+      internalID: -9004706478789800436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_75
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 179
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1fc299ed433ed120800000000000000
+      internalID: 2440444457805598495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_76
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 175
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a1bcf34ac27da90800000000000000
+      internalID: -7289308387919324639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_77
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 175
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4dfbabc5290e1a0800000000000000
+      internalID: -6782260111852186444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_78
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 185
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca257a0d6e1ed5c0800000000000000
+      internalID: -4188877149732263225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_79
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 185
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2423002ca674ea3c0800000000000000
+      internalID: -4346458066519051710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_80
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 191
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 999d4bc27abd56b00800000000000000
+      internalID: 821304018121054617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_81
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 191
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d84e84f7ba56acea0800000000000000
+      internalID: -5851752978565241715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_82
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 173
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b8e9a3050427c410800000000000000
+      internalID: 1497205005078882482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_83
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 173
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 751d99a6a7e0a9410800000000000000
+      internalID: 1484514946109264215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_84
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 167
+        width: 62
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2494469e2f81cef80800000000000000
+      internalID: -8076052600205326014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_85
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 168
+        width: 62
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7276bb631b6c94a80800000000000000
+      internalID: -8482029958745856217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_86
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 160
+        width: 46
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bfa84f0e73f62e10800000000000000
+      internalID: 2172691593000693683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_87
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 63
+        width: 33
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07241644997412280800000000000000
+      internalID: -9069889450944675216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_88
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 63
+        width: 41
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b913f639bf8e4d0800000000000000
+      internalID: -3104955332427670662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_89
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 110
+        width: 33
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40178d837ca764d10800000000000000
+      internalID: 2109508471540445444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_90
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 141
+        width: 33
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30646d5acf565bf90800000000000000
+      internalID: -6938527515105933821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_91
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 59
+        width: 69
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feadc57f77d33d310800000000000000
+      internalID: 1428553092267039471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_92
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 44
+        width: 62
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 041f7e36fef6b0dc0800000000000000
+      internalID: -3671717997226495680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_93
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 22
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463eabd719bdc5120800000000000000
+      internalID: 2404037719035143012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_94
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 20
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc22c8a264ebe310800000000000000
+      internalID: 1435492018636860638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_95
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 20
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b21083de15664eff0800000000000000
+      internalID: -7768797289643733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_96
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 22
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a0e8a354756f9390800000000000000
+      internalID: -7809411678542962519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_97
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 22
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7af88d545b3d56fd0800000000000000
+      internalID: -2349238855089483865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_98
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 22
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f6dd7a90b38f9270800000000000000
+      internalID: 8259465036150200056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_99
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 20
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf60e525453fc0670800000000000000
+      internalID: 8506441339680720636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_100
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 22
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15c3eea7027881790800000000000000
+      internalID: -7559143400970240943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_101
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 22
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebfc33a84fea5f910800000000000000
+      internalID: 1870593585556213694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_102
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 22
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f4a9eec946514f0800000000000000
+      internalID: -858669528763445463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_103
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 22
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc9e631230fc82860800000000000000
+      internalID: 7505476391362030029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_104
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 22
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf143da4793593980800000000000000
+      internalID: -8558717707580390917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_105
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 22
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd74bb135bbe40f0800000000000000
+      internalID: -1130760490801922562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_106
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 20
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc05936497dcf4b80800000000000000
+      internalID: -8408276058524528436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_107
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 22
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac591dc46a433d30800000000000000
+      internalID: 4409950256924023975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_108
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 22
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2979810d89f58cee0800000000000000
+      internalID: -1240636587409631342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_109
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 9
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d95e830b94d5f4800800000000000000
+      internalID: 598799846534079901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_110
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 9
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa6b93cd79938f10800000000000000
+      internalID: 2270827402556566180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_111
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 9
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdc9670f5692a34c0800000000000000
+      internalID: -4307084575823717156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_112
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 9
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1537e90ccc0a9660800000000000000
+      internalID: 7393235808761099550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_113
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 9
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b01f9517480dc460800000000000000
+      internalID: 7263470875416924345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_114
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 9
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15609920d653292f0800000000000000
+      internalID: -967652227619944879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_115
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 9
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a6aacab5f76f7c0800000000000000
+      internalID: -4037899984175469959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_116
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 9
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec74880c2f13e6720800000000000000
+      internalID: 2841263333599365070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_117
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 9
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee4403e770739090800000000000000
+      internalID: -8028950050459332889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_118
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 9
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc9e7d28efebaa60800000000000000
+      internalID: 7686500969512606967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_119
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 9
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1f916b9d64a039a0800000000000000
+      internalID: -6255319091752362209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_120
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 9
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cdef4ddf3796e6e0800000000000000
+      internalID: -1808591899790938681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_0: -6278372202467841216
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_1: 1058281491587051965
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_10: -6170391593859017245
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_100: -7559143400970240943
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_101: 1870593585556213694
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_102: -858669528763445463
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_103: 7505476391362030029
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_104: -8558717707580390917
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_105: -1130760490801922562
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_106: -8408276058524528436
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_107: 4409950256924023975
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_108: -1240636587409631342
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_109: 598799846534079901
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_11: 3849213494595784323
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_110: 2270827402556566180
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_111: -4307084575823717156
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_112: 7393235808761099550
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_113: 7263470875416924345
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_114: -967652227619944879
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_115: -4037899984175469959
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_116: 2841263333599365070
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_117: -8028950050459332889
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_118: 7686500969512606967
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_119: -6255319091752362209
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_12: -403553540003038369
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_120: -1808591899790938681
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_13: 6548374149725180773
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_14: 8502118790599482769
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_15: -8185212576271750523
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_16: 964501595025985177
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_17: 5686318087507411045
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_18: 2367614008905000721
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_19: -4448860163672373532
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_2: -7651260629602828423
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_20: -2871751057806991264
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_21: 8874370030269067046
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_22: -2301342588720949507
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_23: 7856048373117359150
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_24: -5115564052094232710
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_25: 4218897658997943610
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_26: -8866325470116329146
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_27: 6822667107701418044
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_28: 2078766536496037354
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_29: 1879750051938886926
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_3: 7884613139666242294
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_30: 4961779426476599296
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_31: -5670176911580735354
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_32: 3306337764991716234
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_33: -3355476842922905050
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_34: -2616191441463739804
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_35: -6880747201357615997
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_36: 3174382766716981289
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_37: -2732316363163874808
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_38: 5820705471704581725
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_39: 6504977590196125048
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_4: 5774235542770808582
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_40: -1569550178667074561
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_41: 3593291379793640928
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_42: 1421815637135837085
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_43: -6222905321408416682
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_44: -2563943105063240725
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_45: -8300135808901968740
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_46: 5008107358462694260
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_47: 7288694890460310069
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_48: 6669694489730803671
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_49: 5405457046461088651
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_5: -2667628421488211242
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_50: 4314360231332852125
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_51: -6651773610454173532
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_52: 115488071771721582
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_53: 1662242733016404811
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_54: 6874651440677807541
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_55: 6808922501022899581
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_56: 468563673666484403
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_57: -267084923177000557
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_58: 9092212216783155247
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_59: 6071144002304019178
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_6: 8048654861333311673
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_60: 1922880768812187325
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_61: 7991906579949901427
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_62: 7898932678037160742
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_63: 8176080405322035580
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_64: 6331909146302379579
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_65: -5006357912949806492
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_66: 2575880022372101941
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_67: 3559928799262611572
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_68: 5516479529556770442
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_69: 8460486264608422651
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_7: 3599588807317312272
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_70: 2859147332157863989
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_71: -5172470773393829281
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_72: 8798117192788514768
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_73: -6190815227480164097
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_74: -9004706478789800436
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_75: 2440444457805598495
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_76: -7289308387919324639
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_77: -6782260111852186444
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_78: -4188877149732263225
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_79: -4346458066519051710
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_8: -8020161565410665365
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_80: 821304018121054617
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_81: -5851752978565241715
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_82: 1497205005078882482
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_83: 1484514946109264215
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_84: -8076052600205326014
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_85: -8482029958745856217
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_86: 2172691593000693683
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_87: -9069889450944675216
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_88: -3104955332427670662
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_89: 2109508471540445444
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_9: 3363334827439922528
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_90: -6938527515105933821
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_91: 1428553092267039471
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_92: -3671717997226495680
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_93: 2404037719035143012
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_94: 1435492018636860638
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_95: -7768797289643733
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_96: -7809411678542962519
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_97: -2349238855089483865
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_98: 8259465036150200056
+      PlayStation - Mega Man X4 - Miscellaneous - Cyberspace Miscellaneous_99: 8506441339680720636
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
