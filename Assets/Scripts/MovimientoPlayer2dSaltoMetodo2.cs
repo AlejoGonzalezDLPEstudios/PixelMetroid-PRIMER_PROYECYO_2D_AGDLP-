@@ -46,6 +46,7 @@ public class MovimientoPlayer2dSaltoMetodo2 : MonoBehaviour
     [Header("Re-Spawn")]
 
     [SerializeField] private Transform spawnPoint;
+    private ControladorPortal puntoSalidaPortal;
 
 
     [Header("Sistema de puntos")]
@@ -272,6 +273,25 @@ public class MovimientoPlayer2dSaltoMetodo2 : MonoBehaviour
             enabled = false;
             return;
         }
+    }
+
+
+    public void ReaparecerJugadorPortal(Vector2 posicionSalida) //Este método es el que se encarga de mirar donde esta la salida del portal y acto seguido, mueve al jugador a dicho punto
+    {
+        //Vector2 salidaPortal = puntoSalidaPortal.getPuntoSalidaPortal();
+
+        //fisica.position = salidaPortal;  //spawnPoint.position;
+        //fisica.linearVelocity = Vector2.zero;
+
+        //if (puntoSalidaPortal == null)
+        //{
+        //    Debug.LogError("El portal no posee ningun punto de salida, por favor asigne y ubique el mismo", this);
+        //    enabled = false;
+        //    return;
+        //}
+
+        fisica.position = posicionSalida;
+        fisica.linearVelocity = Vector2.zero;
     }
 
     public void IncrementoPutuacion(int gananciaPuntuacion)

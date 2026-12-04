@@ -41,6 +41,7 @@ public class ControlEnemigo : MonoBehaviour
         if (collision.gameObject.TryGetComponent(out MovimientoPlayer2dSaltoMetodo2 jugador))
         {
             jugador.quitarVida();
+            
         }
         else
         {

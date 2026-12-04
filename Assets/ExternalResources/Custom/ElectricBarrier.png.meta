@@ -1,0 +1,652 @@
+fileFormatVersion: 2
+guid: 43d01602ca0bf62458fd4ba15205e042
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5674405155909743570
+    second: ElectricBarrier_0
+  - first:
+      213: 231597278269563747
+    second: ElectricBarrier_1
+  - first:
+      213: 6881814369582100148
+    second: ElectricBarrier_2
+  - first:
+      213: -4131904115019703760
+    second: ElectricBarrier_3
+  - first:
+      213: -2238240942293394663
+    second: ElectricBarrier_4
+  - first:
+      213: -1489272333747114911
+    second: ElectricBarrier_5
+  - first:
+      213: 1011652815611854904
+    second: ElectricBarrier_6
+  - first:
+      213: 335878742590040496
+    second: ElectricBarrier_7
+  - first:
+      213: -1923668651543427257
+    second: ElectricBarrier_8
+  - first:
+      213: -3287268090094459810
+    second: ElectricBarrier_9
+  - first:
+      213: 582138325260730748
+    second: ElectricBarrier_10
+  - first:
+      213: 3710825267419667462
+    second: ElectricBarrier_11
+  - first:
+      213: 7958754285254392337
+    second: ElectricBarrier_12
+  - first:
+      213: 1472593956864890944
+    second: ElectricBarrier_13
+  - first:
+      213: 6138893565249486391
+    second: ElectricBarrier_14
+  - first:
+      213: -1320528508213083339
+    second: ElectricBarrier_15
+  - first:
+      213: 4360850839590362379
+    second: ElectricBarrier_16
+  - first:
+      213: -2271114192162761833
+    second: ElectricBarrier_17
+  - first:
+      213: 6978106235517273676
+    second: ElectricBarrier_18
+  - first:
+      213: -4691289188347998230
+    second: ElectricBarrier_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 26
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ElectricBarrier_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 428
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d335adcc698fbe40800000000000000
+      internalID: 5674405155909743570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElectricBarrier_1
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 453
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 363643e5f7cc63300800000000000000
+      internalID: 231597278269563747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElectricBarrier_2
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 454
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4beae1d25bd118f50800000000000000
+      internalID: 6881814369582100148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElectricBarrier_3
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 428
+        width: 38
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a9642691788a6c0800000000000000
+      internalID: -4131904115019703760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElectricBarrier_4
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 428
+        width: 106
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91bddd0c8bb20f0e0800000000000000
+      internalID: -2238240942293394663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElectricBarrier_5
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 428
+        width: 106
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16caf25f3ba055be0800000000000000
+      internalID: -1489272333747114911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElectricBarrier_6
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 447
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 830819630ec1a0e00800000000000000
+      internalID: 1011652815611854904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElectricBarrier_7
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 300
+        width: 106
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b92fa3dfe749a400800000000000000
+      internalID: 335878742590040496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElectricBarrier_8
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 300
+        width: 106
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 747033fad81cd45e0800000000000000
+      internalID: -1923668651543427257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElectricBarrier_9
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 332
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e546178b6174162d0800000000000000
+      internalID: -3287268090094459810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElectricBarrier_10
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 300
+        width: 106
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c718e47f8bb241800800000000000000
+      internalID: 582138325260730748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElectricBarrier_11
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 172
+        width: 106
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60cd7108bef7f7330800000000000000
+      internalID: 3710825267419667462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElectricBarrier_12
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 172
+        width: 106
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11ab43beadc237e60800000000000000
+      internalID: 7958754285254392337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElectricBarrier_13
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 172
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0489151d664bf6410800000000000000
+      internalID: 1472593956864890944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElectricBarrier_14
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 197
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e70ae1c2bb13550800000000000000
+      internalID: 6138893565249486391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElectricBarrier_15
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 198
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 533ce28715a8cade0800000000000000
+      internalID: -1320528508213083339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElectricBarrier_16
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 172
+        width: 38
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0d5f3cdbbad48c30800000000000000
+      internalID: 4360850839590362379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElectricBarrier_17
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 191
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7935ac3dca16b70e0800000000000000
+      internalID: -2271114192162761833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElectricBarrier_18
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 44
+        width: 16
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4602fc46a637d060800000000000000
+      internalID: 6978106235517273676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElectricBarrier_19
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 44
+        width: 16
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef03e5b65135eeb0800000000000000
+      internalID: -4691289188347998230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ElectricBarrier_0: 5674405155909743570
+      ElectricBarrier_1: 231597278269563747
+      ElectricBarrier_10: 582138325260730748
+      ElectricBarrier_11: 3710825267419667462
+      ElectricBarrier_12: 7958754285254392337
+      ElectricBarrier_13: 1472593956864890944
+      ElectricBarrier_14: 6138893565249486391
+      ElectricBarrier_15: -1320528508213083339
+      ElectricBarrier_16: 4360850839590362379
+      ElectricBarrier_17: -2271114192162761833
+      ElectricBarrier_18: 6978106235517273676
+      ElectricBarrier_19: -4691289188347998230
+      ElectricBarrier_2: 6881814369582100148
+      ElectricBarrier_3: -4131904115019703760
+      ElectricBarrier_4: -2238240942293394663
+      ElectricBarrier_5: -1489272333747114911
+      ElectricBarrier_6: 1011652815611854904
+      ElectricBarrier_7: 335878742590040496
+      ElectricBarrier_8: -1923668651543427257
+      ElectricBarrier_9: -3287268090094459810
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
