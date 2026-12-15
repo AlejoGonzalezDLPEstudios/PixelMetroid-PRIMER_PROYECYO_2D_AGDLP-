@@ -1,0 +1,2446 @@
+fileFormatVersion: 2
+guid: 780d743f091df72499ec91cc9ff49262
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -606843397326523666
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_0
+  - first:
+      213: -138861148420011082
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_1
+  - first:
+      213: -867219637621975970
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_2
+  - first:
+      213: 4517870111653197758
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_3
+  - first:
+      213: -5875779449095427373
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_4
+  - first:
+      213: -156077027314208487
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_5
+  - first:
+      213: 8392123925504449572
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_6
+  - first:
+      213: -8586446391163711004
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_7
+  - first:
+      213: -6850987524661829175
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_8
+  - first:
+      213: -5859303903000517395
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_9
+  - first:
+      213: -3702163596883035725
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_10
+  - first:
+      213: 704971272539003952
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_11
+  - first:
+      213: -2756749918867344317
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_12
+  - first:
+      213: -1439699122073224677
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_13
+  - first:
+      213: -2329017367677775474
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_14
+  - first:
+      213: -7302420566239226965
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_15
+  - first:
+      213: 883081191479338938
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_16
+  - first:
+      213: -8343213228510269424
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_17
+  - first:
+      213: -3070704414452766610
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_18
+  - first:
+      213: 1844039169061688308
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_19
+  - first:
+      213: 4231367290169933754
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_20
+  - first:
+      213: 7119073712850087878
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_21
+  - first:
+      213: 7897831587315578539
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_22
+  - first:
+      213: 6606285170591265310
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_23
+  - first:
+      213: 4076926623880649054
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_24
+  - first:
+      213: 3298455304185161863
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_25
+  - first:
+      213: 4958735402837732393
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_26
+  - first:
+      213: -5696087091152774338
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_27
+  - first:
+      213: 2844855063807468484
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_28
+  - first:
+      213: 9132307393605186739
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_29
+  - first:
+      213: -7566172903184332432
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_30
+  - first:
+      213: 1743548306906805156
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_31
+  - first:
+      213: -7165906130144587062
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_32
+  - first:
+      213: -4092736684801180589
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_33
+  - first:
+      213: -5679727649290540966
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_34
+  - first:
+      213: 8413301274734185112
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_35
+  - first:
+      213: -5151985422546902117
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_36
+  - first:
+      213: -3272575870982026095
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_37
+  - first:
+      213: -7144198636707385171
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_38
+  - first:
+      213: 7665074290979521209
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_39
+  - first:
+      213: 2622468876037633236
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_40
+  - first:
+      213: 6173646545426679014
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_41
+  - first:
+      213: 4975722814284720155
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_42
+  - first:
+      213: -1123288159244731943
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_43
+  - first:
+      213: -9222040314320463153
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_44
+  - first:
+      213: -8611600065697226044
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_45
+  - first:
+      213: 5899721776652191368
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_46
+  - first:
+      213: -6271349840604768720
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_47
+  - first:
+      213: -2056018796294031078
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_48
+  - first:
+      213: -114900836147338558
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_49
+  - first:
+      213: 5956397824459621586
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_50
+  - first:
+      213: -3066242524644432032
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_51
+  - first:
+      213: 7241111605333675542
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_52
+  - first:
+      213: -3105686363377172321
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_53
+  - first:
+      213: -6274652725072079248
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_54
+  - first:
+      213: -3707897500821431159
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_55
+  - first:
+      213: -2076255055809984563
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_56
+  - first:
+      213: -2749258943751240871
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_57
+  - first:
+      213: 5656366549150148757
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_58
+  - first:
+      213: -7418443749363539190
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_59
+  - first:
+      213: -4506857633189755781
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_60
+  - first:
+      213: -1802341863277819498
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_61
+  - first:
+      213: -6150954263252148116
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_62
+  - first:
+      213: 2081582261185363162
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_63
+  - first:
+      213: -832099397142845382
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_64
+  - first:
+      213: 3997910157688275534
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_65
+  - first:
+      213: -1154569331984489474
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_66
+  - first:
+      213: -7530162122140983866
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_67
+  - first:
+      213: 1306772067556360259
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_68
+  - first:
+      213: 5447455522281045260
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_69
+  - first:
+      213: 7872934838303849590
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_70
+  - first:
+      213: 9010268418665218039
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_71
+  - first:
+      213: -7809033120002641002
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_72
+  - first:
+      213: -8055301302682237458
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_73
+  - first:
+      213: -3131856271806417707
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_74
+  - first:
+      213: -1519547921689130306
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_75
+  - first:
+      213: 9064953323557564147
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_76
+  - first:
+      213: 8500911445267146857
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_77
+  - first:
+      213: -4655331115870935585
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_78
+  - first:
+      213: -2779930092295562122
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_79
+  - first:
+      213: 2490435993086401746
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_80
+  - first:
+      213: -874249563016883554
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_81
+  - first:
+      213: -2036830742555224239
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_82
+  - first:
+      213: 7266539039995080344
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_83
+  - first:
+      213: 3189407184604267973
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_84
+  - first:
+      213: 8642981478701454010
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_85
+  - first:
+      213: -3753399595788420837
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_86
+  - first:
+      213: 1910019345399568571
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_87
+  - first:
+      213: 4270553265234325277
+    second: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_88
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 25
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_0
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 332
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee2bf04352f0497f0800000000000000
+      internalID: -606843397326523666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_1
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 335
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb825f658aa21ef0800000000000000
+      internalID: -138861148420011082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_2
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 332
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e549c45955407f3f0800000000000000
+      internalID: -867219637621975970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_3
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 316
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb7717a0ee2b2be30800000000000000
+      internalID: 4517870111653197758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_4
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 357
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da6026e8b9057ea0800000000000000
+      internalID: -5875779449095427373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_5
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 350
+        width: 92
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 911765545c085ddf0800000000000000
+      internalID: -156077027314208487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_6
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 331
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42cdfb23f30d67470800000000000000
+      internalID: 8392123925504449572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_7
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 331
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e190cb0080d6d880800000000000000
+      internalID: -8586446391163711004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_8
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 331
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c126e7f4276ce0a0800000000000000
+      internalID: -6850987524661829175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_9
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 331
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de42896e4229faea0800000000000000
+      internalID: -5859303903000517395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_10
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 331
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b97763d2d54f9cc0800000000000000
+      internalID: -3702163596883035725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_11
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 332
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03cda8423af88c900800000000000000
+      internalID: 704971272539003952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_12
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 332
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 344335ffd8e0eb9d0800000000000000
+      internalID: -2756749918867344317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_13
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 325
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1a326db649250ce0800000000000000
+      internalID: -1439699122073224677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_14
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 322
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e81d9d33b0badafd0800000000000000
+      internalID: -2329017367677775474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_15
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 322
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba3ddc45f2798aa90800000000000000
+      internalID: -7302420566239226965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_16
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 277
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab764f53aa5514c00800000000000000
+      internalID: 883081191479338938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_17
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 285
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0103e4dd5c3f63c80800000000000000
+      internalID: -8343213228510269424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_18
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 282
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e68a156ba9aa265d0800000000000000
+      internalID: -3070704414452766610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_19
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 282
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f314d7aad7579910800000000000000
+      internalID: 1844039169061688308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_20
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 243
+        width: 34
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf39c4b126d8ba30800000000000000
+      internalID: 4231367290169933754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_21
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 287
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf2048c2d70cc260800000000000000
+      internalID: 7119073712850087878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_22
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 287
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba6fdc1fbfbba9d60800000000000000
+      internalID: 7897831587315578539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_23
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 287
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e12f50e6c5d3eab50800000000000000
+      internalID: 6606285170591265310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_24
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 287
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e591db7f927249830800000000000000
+      internalID: 4076926623880649054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_25
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 287
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 788a5798f9776cd20800000000000000
+      internalID: 3298455304185161863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_26
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 287
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ceb4d8397f0d440800000000000000
+      internalID: 4958735402837732393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_27
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 225
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b962248fe63f0b0800000000000000
+      internalID: -5696087091152774338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_28
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 264
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c327bb9b94fa7720800000000000000
+      internalID: 2844855063807468484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_29
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 235
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b4b28f70397cbe70800000000000000
+      internalID: 9132307393605186739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_30
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 257
+        width: 92
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0790384f4dd8ff690800000000000000
+      internalID: -7566172903184332432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_31
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 232
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a3f9e982f3523810800000000000000
+      internalID: 1743548306906805156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_32
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 259
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac210fa57569d8c90800000000000000
+      internalID: -7165906130144587062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_33
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 242
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c373f5bada337c0800000000000000
+      internalID: -4092736684801180589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_34
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 228
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a58a213abcd8d21b0800000000000000
+      internalID: -5679727649290540966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_35
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 228
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a4fdc0fec02c470800000000000000
+      internalID: 8413301274734185112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_36
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 228
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b93e919fd887088b0800000000000000
+      internalID: -5151985422546902117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_37
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 228
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19c0a9d85997592d0800000000000000
+      internalID: -3272575870982026095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_38
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 228
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da0f9360135badc90800000000000000
+      internalID: -7144198636707385171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_39
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 232
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b240d2d470df5a60800000000000000
+      internalID: 7665074290979521209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_40
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 150
+        width: 8
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d4bdbe5c81e46420800000000000000
+      internalID: 2622468876037633236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_41
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 150
+        width: 18
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e489fcd2d23da550800000000000000
+      internalID: 6173646545426679014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_42
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 150
+        width: 34
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b186f3e79815d0540800000000000000
+      internalID: 4975722814284720155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_43
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 150
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9b0dfde574960f0800000000000000
+      internalID: -1123288159244731943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_44
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 150
+        width: 66
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcad890d13bb40080800000000000000
+      internalID: -9222040314320463153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_45
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 150
+        width: 66
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c2e260dd537d7880800000000000000
+      internalID: -8611600065697226044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_46
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 150
+        width: 66
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8868df2a2b500e150800000000000000
+      internalID: 5899721776652191368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_47
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 145
+        width: 46
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 036dc880c80b7f8a0800000000000000
+      internalID: -6271349840604768720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_48
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 147
+        width: 60
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a193e5b4ccd8773e0800000000000000
+      internalID: -2056018796294031078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_49
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 142
+        width: 25
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c2ea0d5c4ac76ef0800000000000000
+      internalID: -114900836147338558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_50
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 150
+        width: 55
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d443d3534069a250800000000000000
+      internalID: 5956397824459621586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_51
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 96
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0672f536ba48275d0800000000000000
+      internalID: -3066242524644432032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_52
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 95
+        width: 41
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e4fd6d3a89d7460800000000000000
+      internalID: 7241111605333675542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_53
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 95
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f90012705b266e4d0800000000000000
+      internalID: -3105686363377172321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_54
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 95
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07654215794fbe8a0800000000000000
+      internalID: -6274652725072079248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_55
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 93
+        width: 75
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98cdaf74ed6ea8cc0800000000000000
+      internalID: -3707897500821431159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_56
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 95
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc74657f609af23e0800000000000000
+      internalID: -2076255055809984563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_57
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 95
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 953442e8e8ba8d9d0800000000000000
+      internalID: -2749258943751240871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_58
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 93
+        width: 64
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5982f7168637f7e40800000000000000
+      internalID: 5656366549150148757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_59
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 93
+        width: 57
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0328fce6b46c0990800000000000000
+      internalID: -7418443749363539190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_60
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 95
+        width: 40
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7487786cdc6471c0800000000000000
+      internalID: -4506857633189755781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_61
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 93
+        width: 60
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6998283ef9bccf6e0800000000000000
+      internalID: -1802341863277819498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_62
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 95
+        width: 30
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c606e2dcfab63aaa0800000000000000
+      internalID: -6150954263252148116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_63
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 95
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adc35b0b90443ec10800000000000000
+      internalID: 2081582261185363162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_64
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 95
+        width: 30
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a38eb77c10ac374f0800000000000000
+      internalID: -832099397142845382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_65
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 95
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e428fe84b1e6b7730800000000000000
+      internalID: 3997910157688275534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_66
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 95
+        width: 51
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef3218a4f452affe0800000000000000
+      internalID: -1154569331984489474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_67
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 95
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cd5fa8427d7f7790800000000000000
+      internalID: -7530162122140983866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_68
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 95
+        width: 42
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34089199546922210800000000000000
+      internalID: 1306772067556360259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_69
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 72
+        width: 37
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d3d478fef399b40800000000000000
+      internalID: 5447455522281045260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_70
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 73
+        width: 92
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67cf5e8d588424d60800000000000000
+      internalID: 7872934838303849590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_71
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 71
+        width: 61
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fff5796367ea0d70800000000000000
+      internalID: 9010268418665218039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_72
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 73
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6937bfa50cdb0a390800000000000000
+      internalID: -7809033120002641002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_73
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 73
+        width: 57
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee542eed422d53090800000000000000
+      internalID: -8055301302682237458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_74
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 73
+        width: 31
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d4366760596984d0800000000000000
+      internalID: -3131856271806417707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_75
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 73
+        width: 45
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba4984573b79eae0800000000000000
+      internalID: -1519547921689130306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_76
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 71
+        width: 65
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fe2524050f2dcd70800000000000000
+      internalID: 9064953323557564147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_77
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 71
+        width: 66
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96863327bed49f570800000000000000
+      internalID: 8500911445267146857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_78
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 73
+        width: 31
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5a0bed301f46fb0800000000000000
+      internalID: -4655331115870935585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_79
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 71
+        width: 51
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67cdd4c4f44bb69d0800000000000000
+      internalID: -2779930092295562122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_80
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 72
+        width: 28
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dc13cf375ecf8220800000000000000
+      internalID: 2490435993086401746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_81
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 71
+        width: 75
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e92965787aa0ed3f0800000000000000
+      internalID: -874249563016883554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_82
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 73
+        width: 78
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15796623b39bbb3e0800000000000000
+      internalID: -2036830742555224239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_83
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 73
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89e2a61d1cee7d460800000000000000
+      internalID: 7266539039995080344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_84
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 71
+        width: 61
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c58a6aafec034c20800000000000000
+      internalID: 3189407184604267973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_85
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 73
+        width: 39
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2d746ccd902f770800000000000000
+      internalID: 8642981478701454010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_86
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 31
+        width: 51
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b19bfe834fe39ebc0800000000000000
+      internalID: -3753399595788420837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_87
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 32
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb85aa49970c18a10800000000000000
+      internalID: 1910019345399568571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_88
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 33
+        width: 84
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1f2da0819d044b30800000000000000
+      internalID: 4270553265234325277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_0: -606843397326523666
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_1: -138861148420011082
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_10: -3702163596883035725
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_11: 704971272539003952
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_12: -2756749918867344317
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_13: -1439699122073224677
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_14: -2329017367677775474
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_15: -7302420566239226965
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_16: 883081191479338938
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_17: -8343213228510269424
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_18: -3070704414452766610
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_19: 1844039169061688308
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_2: -867219637621975970
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_20: 4231367290169933754
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_21: 7119073712850087878
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_22: 7897831587315578539
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_23: 6606285170591265310
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_24: 4076926623880649054
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_25: 3298455304185161863
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_26: 4958735402837732393
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_27: -5696087091152774338
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_28: 2844855063807468484
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_29: 9132307393605186739
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_3: 4517870111653197758
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_30: -7566172903184332432
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_31: 1743548306906805156
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_32: -7165906130144587062
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_33: -4092736684801180589
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_34: -5679727649290540966
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_35: 8413301274734185112
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_36: -5151985422546902117
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_37: -3272575870982026095
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_38: -7144198636707385171
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_39: 7665074290979521209
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_4: -5875779449095427373
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_40: 2622468876037633236
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_41: 6173646545426679014
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_42: 4975722814284720155
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_43: -1123288159244731943
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_44: -9222040314320463153
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_45: -8611600065697226044
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_46: 5899721776652191368
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_47: -6271349840604768720
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_48: -2056018796294031078
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_49: -114900836147338558
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_5: -156077027314208487
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_50: 5956397824459621586
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_51: -3066242524644432032
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_52: 7241111605333675542
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_53: -3105686363377172321
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_54: -6274652725072079248
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_55: -3707897500821431159
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_56: -2076255055809984563
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_57: -2749258943751240871
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_58: 5656366549150148757
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_59: -7418443749363539190
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_6: 8392123925504449572
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_60: -4506857633189755781
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_61: -1802341863277819498
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_62: -6150954263252148116
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_63: 2081582261185363162
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_64: -832099397142845382
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_65: 3997910157688275534
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_66: -1154569331984489474
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_67: -7530162122140983866
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_68: 1306772067556360259
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_69: 5447455522281045260
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_7: -8586446391163711004
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_70: 7872934838303849590
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_71: 9010268418665218039
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_72: -7809033120002641002
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_73: -8055301302682237458
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_74: -3131856271806417707
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_75: -1519547921689130306
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_76: 9064953323557564147
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_77: 8500911445267146857
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_78: -4655331115870935585
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_79: -2779930092295562122
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_8: -6850987524661829175
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_80: 2490435993086401746
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_81: -874249563016883554
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_82: -2036830742555224239
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_83: 7266539039995080344
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_84: 3189407184604267973
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_85: 8642981478701454010
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_86: -3753399595788420837
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_87: 1910019345399568571
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_88: 4270553265234325277
+      PlayStation - Mega Man X6 - Miscellaneous - Nightmare Effects_9: -5859303903000517395
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

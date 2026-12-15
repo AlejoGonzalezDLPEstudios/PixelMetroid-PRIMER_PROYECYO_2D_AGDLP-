@@ -1,0 +1,2368 @@
+fileFormatVersion: 2
+guid: b8ea0dadcd9e85544b4bc4ca6b8276e5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2723170973252300544
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_0
+  - first:
+      213: 4805136559712280926
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_1
+  - first:
+      213: -1032707152239916834
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_2
+  - first:
+      213: 2719249094309575223
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_3
+  - first:
+      213: -4098463102036459391
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_4
+  - first:
+      213: -4655300520433787236
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_5
+  - first:
+      213: 5252947054591373565
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_6
+  - first:
+      213: -8785880461609852286
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_7
+  - first:
+      213: -717978625810529014
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_8
+  - first:
+      213: -7211786903763762571
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_9
+  - first:
+      213: 3510016949933465344
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_10
+  - first:
+      213: 1930047415332236089
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_11
+  - first:
+      213: -8770556376717874701
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_12
+  - first:
+      213: 6496473867908675845
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_13
+  - first:
+      213: 6199646781875080266
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_14
+  - first:
+      213: 2133491670339748259
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_15
+  - first:
+      213: 8962497704960690726
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_16
+  - first:
+      213: -2162486051678429504
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_17
+  - first:
+      213: 8846056396238755328
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_18
+  - first:
+      213: -2902349234657357701
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_19
+  - first:
+      213: -3504760444647026043
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_20
+  - first:
+      213: 4614067652128940663
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_21
+  - first:
+      213: 6911721415661910463
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_22
+  - first:
+      213: 4354738438372844754
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_23
+  - first:
+      213: 3047218183275491095
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_24
+  - first:
+      213: 3155953542973409620
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_25
+  - first:
+      213: -3072879422115594934
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_26
+  - first:
+      213: 4142280134579703223
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_27
+  - first:
+      213: 948107246871167606
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_28
+  - first:
+      213: 3443749739250964282
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_29
+  - first:
+      213: 6187185588546858352
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_30
+  - first:
+      213: 3367407718087390006
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_31
+  - first:
+      213: 626317639369658172
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_32
+  - first:
+      213: 768525233254903379
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_33
+  - first:
+      213: -7019271356573255606
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_34
+  - first:
+      213: -2707548862656230203
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_35
+  - first:
+      213: 1198128328241597258
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_36
+  - first:
+      213: 573322236340199421
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_37
+  - first:
+      213: 4790971667442471651
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_38
+  - first:
+      213: -7057718539972426069
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_39
+  - first:
+      213: -8624163564345502703
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_40
+  - first:
+      213: -3153775536161737111
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_41
+  - first:
+      213: 900279206103236845
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_42
+  - first:
+      213: -7987923396762468271
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_43
+  - first:
+      213: 7276348356648116502
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_44
+  - first:
+      213: 6710791236711869390
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_45
+  - first:
+      213: 1538274467274897400
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_46
+  - first:
+      213: -7177479199726748717
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_47
+  - first:
+      213: 3451401262914112255
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_48
+  - first:
+      213: 3337366721841317026
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_49
+  - first:
+      213: -5778598859417332606
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_50
+  - first:
+      213: -4492586321477126436
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_51
+  - first:
+      213: 3334519827811839159
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_52
+  - first:
+      213: -2430874424936555751
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_53
+  - first:
+      213: 4986633242573394464
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_54
+  - first:
+      213: -8475339150864961781
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_55
+  - first:
+      213: -8571279739369195629
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_56
+  - first:
+      213: -121859121908202128
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_57
+  - first:
+      213: 4850316365899523443
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_58
+  - first:
+      213: 2961076733551143664
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_59
+  - first:
+      213: 1806941971135160587
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_60
+  - first:
+      213: -6472162384096544437
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_61
+  - first:
+      213: -6855037931643887263
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_62
+  - first:
+      213: -5473974756139186080
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_63
+  - first:
+      213: -3096103110431493429
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_64
+  - first:
+      213: -6740856948630223400
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_65
+  - first:
+      213: -1124150554848452316
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_66
+  - first:
+      213: -2522212725020868137
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_67
+  - first:
+      213: -8509068461877643570
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_68
+  - first:
+      213: 1954440213211904333
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_69
+  - first:
+      213: 7807235432737576817
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_70
+  - first:
+      213: -1382553298739518735
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_71
+  - first:
+      213: -3265859733123224769
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_72
+  - first:
+      213: -7158556742565970725
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_73
+  - first:
+      213: -2276120967188274828
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_74
+  - first:
+      213: -4242130594199878486
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_75
+  - first:
+      213: 2627400823827220585
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_76
+  - first:
+      213: -7660633732875098375
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_77
+  - first:
+      213: -8273272721186617185
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_78
+  - first:
+      213: 8855422690361485069
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_79
+  - first:
+      213: 5979963123519977660
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_80
+  - first:
+      213: -7684132516567300257
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_81
+  - first:
+      213: -8904894990896778665
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_82
+  - first:
+      213: 8568704823500335491
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_83
+  - first:
+      213: -4642316814250861583
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_84
+  - first:
+      213: -5610408596028258165
+    second: PlayStation - Mega Man X5 - Stage Objects - Boss Door_85
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 18
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 153
+        width: 32
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00154a48d6a553ad0800000000000000
+      internalID: -2723170973252300544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_1
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 151
+        width: 32
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e51a4ea0e364fa240800000000000000
+      internalID: 4805136559712280926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_2
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 158
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed80cb901561ba1f0800000000000000
+      internalID: -1032707152239916834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_3
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 169
+        width: 32
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73aff12e4a6bcb520800000000000000
+      internalID: 2719249094309575223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_4
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 113
+        width: 32
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1804216f5855f17c0800000000000000
+      internalID: -4098463102036459391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_5
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 113
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9e5adc67dc056fb0800000000000000
+      internalID: -4655300520433787236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_6
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 113
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df07adcc38736e840800000000000000
+      internalID: 5252947054591373565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_7
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 113
+        width: 32
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28223be0548421680800000000000000
+      internalID: -8785880461609852286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_8
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 93
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a058d3c6e3a3906f0800000000000000
+      internalID: -717978625810529014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_9
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 93
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 572c85d45069aeb90800000000000000
+      internalID: -7211786903763762571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_10
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 93
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f5260b1d516b030800000000000000
+      internalID: 3510016949933465344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_11
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 93
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93be98ef5e7e8ca10800000000000000
+      internalID: 1930047415332236089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_12
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 93
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f9a13b9179b84680800000000000000
+      internalID: -8770556376717874701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_13
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 73
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 509fd45209c182a50800000000000000
+      internalID: 6496473867908675845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_14
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 73
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4cce86a6e1990650800000000000000
+      internalID: 6199646781875080266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_15
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 73
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a10bd5de5fab9d10800000000000000
+      internalID: 2133491670339748259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_16
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 73
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62a8f646d20316c70800000000000000
+      internalID: 8962497704960690726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_17
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 73
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce58f1b46e4df1e0800000000000000
+      internalID: -2162486051678429504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_18
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 53
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00612e88c6183ca70800000000000000
+      internalID: 8846056396238755328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_19
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 53
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b701f169fb8c8b7d0800000000000000
+      internalID: -2902349234657357701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_20
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 53
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58259f1d1f69c5fc0800000000000000
+      internalID: -3504760444647026043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_21
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 53
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77224ce4516780040800000000000000
+      internalID: 4614067652128940663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_22
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 53
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb9fcf6f10e5bef50800000000000000
+      internalID: 6911721415661910463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_23
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 53
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d4e3fc89832f6c30800000000000000
+      internalID: 4354738438372844754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_24
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 41
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f2f37fac4e94a20800000000000000
+      internalID: 3047218183275491095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_25
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 29
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 459c090c6033ccb20800000000000000
+      internalID: 3155953542973409620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_26
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 41
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4d31374270fa55d0800000000000000
+      internalID: -3072879422115594934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_27
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 41
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bdc7cde5d55c7930800000000000000
+      internalID: 4142280134579703223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_28
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 27
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 672caba848a582d00800000000000000
+      internalID: 948107246871167606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_29
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 41
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a37d56f5428aacf20800000000000000
+      internalID: 3443749739250964282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_30
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 27
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d60ccf28c4dd550800000000000000
+      internalID: 6187185588546858352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_31
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 29
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 633f1827a7f6bbe20800000000000000
+      internalID: 3367407718087390006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_32
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 41
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f803b139021b800800000000000000
+      internalID: 626317639369658172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_33
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 29
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e2519b0a95aaa00800000000000000
+      internalID: 768525233254903379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_34
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 41
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a48706114e9869e90800000000000000
+      internalID: -7019271356573255606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_35
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 41
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cccc5597aadc6ad0800000000000000
+      internalID: -2707548862656230203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_36
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 29
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b4c28dd5b90a010800000000000000
+      internalID: 1198128328241597258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_37
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 27
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dffd3ee4989d4f700800000000000000
+      internalID: 573322236340199421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_38
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 41
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e29ede0953fc7240800000000000000
+      internalID: 4790971667442471651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_39
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 28
+        width: 19
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba6414c9162fd0e90800000000000000
+      internalID: -7057718539972426069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_40
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 41
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 114d1565ee0d05880800000000000000
+      internalID: -8624163564345502703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_41
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 41
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96633c9fbd98b34d0800000000000000
+      internalID: -3153775536161737111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_42
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 29
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de044760b2f6e7c00800000000000000
+      internalID: 900279206103236845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_43
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 41
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15001f21ef1352190800000000000000
+      internalID: -7987923396762468271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_44
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 29
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61122045748caf460800000000000000
+      internalID: 7276348356648116502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_45
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 41
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecbe3021315812d50800000000000000
+      internalID: 6710791236711869390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_46
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 27
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f739f45a7c095510800000000000000
+      internalID: 1538274467274897400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_47
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 39
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3db388d12b8746c90800000000000000
+      internalID: -7177479199726748717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_48
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 29
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa845d8927d5ef20800000000000000
+      internalID: 3451401262914112255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_49
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 41
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4cf84f955b05e20800000000000000
+      internalID: 3337366721841317026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_50
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 29
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 284d3f424fa4ecfa0800000000000000
+      internalID: -5778598859417332606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_51
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 41
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd6b3991b8027a1c0800000000000000
+      internalID: -4492586321477126436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_52
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 29
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bca839cd18964e20800000000000000
+      internalID: 3334519827811839159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_53
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 41
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91b1310079cc34ed0800000000000000
+      internalID: -2430874424936555751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_54
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 41
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 022ddb88384143540800000000000000
+      internalID: 4986633242573394464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_55
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 29
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0fabb152fb816a80800000000000000
+      internalID: -8475339150864961781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_56
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 41
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39775685d72bc0980800000000000000
+      internalID: -8571279739369195629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_57
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 29
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 075450636c11f4ef0800000000000000
+      internalID: -121859121908202128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_58
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 17
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37564b56909cf4340800000000000000
+      internalID: 4850316365899523443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_59
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 17
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa6df7c99bd71920800000000000000
+      internalID: 2961076733551143664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_60
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 15
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b01614f262c831910800000000000000
+      internalID: 1806941971135160587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_61
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 15
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b49b7474a924e26a0800000000000000
+      internalID: -6472162384096544437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_62
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 15
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 161a98a12530ed0a0800000000000000
+      internalID: -6855037931643887263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_63
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 17
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0684ede26f88804b0800000000000000
+      internalID: -5473974756139186080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_64
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 17
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc2bfbaff9e6805d0800000000000000
+      internalID: -3096103110431493429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_65
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 17
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d50c2fd15aa372a0800000000000000
+      internalID: -6740856948630223400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_66
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 17
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4212330c6073660f0800000000000000
+      internalID: -1124150554848452316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_67
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 15
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d1492dc3ec4ffcd0800000000000000
+      internalID: -2522212725020868137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_68
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 17
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec6bd402157b9e980800000000000000
+      internalID: -8509068461877643570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_69
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 17
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d49fb33d4019f1b10800000000000000
+      internalID: 1954440213211904333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_70
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 17
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1779a26f24fd85c60800000000000000
+      internalID: 7807235432737576817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_71
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 5
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f22691991f20dce0800000000000000
+      internalID: -1382553298739518735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_72
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 5
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b20f040e55da2d0800000000000000
+      internalID: -3265859733123224769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_73
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 5
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdcb0eef192b7ac90800000000000000
+      internalID: -7158556742565970725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_74
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 5
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 471acec2a089960e0800000000000000
+      internalID: -2276120967188274828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_75
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa446e943bce025c0800000000000000
+      internalID: -4242130594199878486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_76
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 5
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9684ac2f027667420800000000000000
+      internalID: 2627400823827220585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_77
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 5
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f6ea9d2536ffa590800000000000000
+      internalID: -7660633732875098375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_78
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 5
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f980eb33b4e6f2d80800000000000000
+      internalID: -8273272721186617185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_79
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 5
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d072ee2d408c4ea70800000000000000
+      internalID: 8855422690361485069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_80
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb8f75317c81df250800000000000000
+      internalID: 5979963123519977660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_81
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 5
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f574afe303a7c5590800000000000000
+      internalID: -7684132516567300257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_82
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75231799f257b6480800000000000000
+      internalID: -8904894990896778665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_83
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 389e9e553a72ae670800000000000000
+      internalID: 8568704823500335491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_84
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 5
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb11c7147d239fb0800000000000000
+      internalID: -4642316814250861583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation - Mega Man X5 - Stage Objects - Boss Door_85
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 3
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8800fc6b13d322b0800000000000000
+      internalID: -5610408596028258165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_0: -2723170973252300544
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_1: 4805136559712280926
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_10: 3510016949933465344
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_11: 1930047415332236089
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_12: -8770556376717874701
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_13: 6496473867908675845
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_14: 6199646781875080266
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_15: 2133491670339748259
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_16: 8962497704960690726
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_17: -2162486051678429504
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_18: 8846056396238755328
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_19: -2902349234657357701
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_2: -1032707152239916834
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_20: -3504760444647026043
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_21: 4614067652128940663
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_22: 6911721415661910463
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_23: 4354738438372844754
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_24: 3047218183275491095
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_25: 3155953542973409620
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_26: -3072879422115594934
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_27: 4142280134579703223
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_28: 948107246871167606
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_29: 3443749739250964282
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_3: 2719249094309575223
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_30: 6187185588546858352
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_31: 3367407718087390006
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_32: 626317639369658172
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_33: 768525233254903379
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_34: -7019271356573255606
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_35: -2707548862656230203
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_36: 1198128328241597258
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_37: 573322236340199421
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_38: 4790971667442471651
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_39: -7057718539972426069
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_4: -4098463102036459391
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_40: -8624163564345502703
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_41: -3153775536161737111
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_42: 900279206103236845
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_43: -7987923396762468271
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_44: 7276348356648116502
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_45: 6710791236711869390
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_46: 1538274467274897400
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_47: -7177479199726748717
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_48: 3451401262914112255
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_49: 3337366721841317026
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_5: -4655300520433787236
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_50: -5778598859417332606
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_51: -4492586321477126436
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_52: 3334519827811839159
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_53: -2430874424936555751
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_54: 4986633242573394464
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_55: -8475339150864961781
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_56: -8571279739369195629
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_57: -121859121908202128
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_58: 4850316365899523443
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_59: 2961076733551143664
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_6: 5252947054591373565
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_60: 1806941971135160587
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_61: -6472162384096544437
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_62: -6855037931643887263
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_63: -5473974756139186080
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_64: -3096103110431493429
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_65: -6740856948630223400
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_66: -1124150554848452316
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_67: -2522212725020868137
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_68: -8509068461877643570
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_69: 1954440213211904333
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_7: -8785880461609852286
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_70: 7807235432737576817
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_71: -1382553298739518735
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_72: -3265859733123224769
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_73: -7158556742565970725
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_74: -2276120967188274828
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_75: -4242130594199878486
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_76: 2627400823827220585
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_77: -7660633732875098375
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_78: -8273272721186617185
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_79: 8855422690361485069
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_8: -717978625810529014
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_80: 5979963123519977660
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_81: -7684132516567300257
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_82: -8904894990896778665
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_83: 8568704823500335491
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_84: -4642316814250861583
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_85: -5610408596028258165
+      PlayStation - Mega Man X5 - Stage Objects - Boss Door_9: -7211786903763762571
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
