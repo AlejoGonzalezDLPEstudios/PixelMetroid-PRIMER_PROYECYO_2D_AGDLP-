@@ -129,7 +129,8 @@ public class MovimientoPlayer2dSaltoMetodo2 : MonoBehaviour
 
         hud.setTiempo(segundosRestantes);
 
-        hud.setPowerUps(GameObject.FindGameObjectsWithTag("Bolutas de energía restantes: ").Length); // <-- Acuerdate de hablar con esto con Andrés, porque ps si deja agarrar los PowerUps pero no los resta :/
+        //hud.setPowerUps(GameObject.FindGameObjectsWithTag("Bolutas de energía restantes: ").Length); // <-- Acuerdate de hablar con esto con Andrés, porque ps si deja agarrar los PowerUps pero no los resta :/
+        hud.setPowerUps(GameObject.FindGameObjectsWithTag("PowerUp").Length);
 
         if (tiempoEmpleado >= tiempoLimiteNvl)
         {
