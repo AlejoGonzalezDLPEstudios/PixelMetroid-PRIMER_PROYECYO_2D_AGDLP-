@@ -5,20 +5,20 @@ public class AccionBoton : MonoBehaviour
 {
     // Start is called once before the first execution of Update after the MonoBehaviour is created
 
+
+    [Header("Movimiento")]
+
+    [SerializeField, Min(0f)] private float velocity = 2f;
+
+    [SerializeField] private Vector2 posicionFinal;
+
     private Boolean estaPresionado = false;
 
-    private Vector2 posicionInicial;
-
-   
+    private Vector2 posicionInicial;   
 
     private Rigidbody2D fisica;
 
 
-    [Header("Movimiento")]
-
-    [SerializeField, Min(0f)] private float velocity;
-
-    [SerializeField] private Vector2 posicionFinal;
 
     void Start()
     {
@@ -26,6 +26,13 @@ public class AccionBoton : MonoBehaviour
     }
 
 
+    void Awake()
+    {
+        fisica = GetComponent<Rigidbody2D>();
+        posicionInicial = fisica.position;
+    }
+    
+    
     public Boolean estaBotonPresionado()
     {
         if (!estaPresionado) {
@@ -37,15 +44,24 @@ public class AccionBoton : MonoBehaviour
         }
     }
 
-    private void onCollisionEnter2D(Collision collision)
+    private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (!collision.gameObject.CompareTag("Player")) return;
-        if (!collision.gameObject.CompareTag("CajaFisicas")) return;
+       // if (!collision.gameObject.CompareTag("Player") || !collision.gameObject.CompareTag("CajaFisicas")) return;
+        
 
-        if (collision.gameObject.TryGetComponent(out MovimientoPlayer2dSaltoMetodo2 jugador))
+        if (collision.gameObject.CompareTag("Player") || !collision.gameObject.CompareTag("CajaFisicas"))
         {
             estaPresionado = true;
-            Vector2.MoveTowards(fisica.position, posicionFinal, velocity * Time.fixedDeltaTime);
+            //Vector2.MoveTowards(fisica.position, posicionFinal, velocity * Time.fixedDeltaTime);
+        }
+    }
+
+    private void OnCollisionExit2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Player") || !collision.gameObject.CompareTag("CajaFisicas"))
+        {
+            estaPresionado = false;
+           
         }
     }
 
@@ -57,6 +73,10 @@ public class AccionBoton : MonoBehaviour
 
     private void FixedUpdate()
     {
-        estaBotonPresionado();
+        Vector2 destino = estaBotonPresionado() ? posicionFinal : posicionInicial;
+
+        //destino.x = posicionFinal.x;
+
+        fisica.MovePosition(Vector2.MoveTowards(fisica.position, destino, velocity * Time.fixedDeltaTime));
     }
 }
