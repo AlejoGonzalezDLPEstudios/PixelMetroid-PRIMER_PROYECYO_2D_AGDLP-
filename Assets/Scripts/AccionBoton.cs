@@ -11,12 +11,17 @@ public class AccionBoton : MonoBehaviour
     [SerializeField, Min(0f)] private float velocity = 2f;
 
     [SerializeField] private Vector2 posicionFinal;
+    [SerializeField] private float densidadBajada;
+
+
 
     private Boolean estaPresionado = false;
 
     private Vector2 posicionInicial;   
 
     private Rigidbody2D fisica;
+
+    Vector2 destino;
 
 
 
@@ -73,10 +78,38 @@ public class AccionBoton : MonoBehaviour
 
     private void FixedUpdate()
     {
-        Vector2 destino = estaBotonPresionado() ? posicionFinal : posicionInicial;
+        //Vector2 destino = estaBotonPresionado() ? posicionFinal : posicionInicial;
+
+
+        
+
+        if (estaBotonPresionado())
+        {
+            //destino.y = posicionInicial.y - densidadBajada;
+            //destino.x = posicionInicial.x;
+
+            destino = posicionFinal;
+
+        } else
+        {
+            // destino.y = posicionInicial.y + densidadBajada;
+            // destino.x = posicionInicial.x;
+
+            destino = posicionInicial;
+        }
 
         //destino.x = posicionFinal.x;
 
-        fisica.MovePosition(Vector2.MoveTowards(fisica.position, destino, velocity * Time.fixedDeltaTime));
+        //fisica.MovePosition(Vector2.MoveTowards(fisica.position, destino, velocity * Time.fixedDeltaTime));
+
+        moverse();
+
     }
+
+    private void moverse() { fisica.MovePosition(Vector2.MoveTowards(fisica.position, destino, velocity * Time.fixedDeltaTime));  }
+
+    //fisica.MovePosition(Vector2.MoveTowards(fisica.position, destino, velocity * Time.fixedDeltaTime));
+
+    
+
 }
