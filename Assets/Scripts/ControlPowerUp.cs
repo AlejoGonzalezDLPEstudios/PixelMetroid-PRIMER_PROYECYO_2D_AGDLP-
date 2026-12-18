@@ -29,6 +29,8 @@ public class ControlPowerUp : MonoBehaviour
             jugador.IncrementoPutuacion(gananciaPuntuación);
             Destroy(gameObject);
 
+            
+
             numColeccionables--;
             hud.setPowerUps(numColeccionables);
             

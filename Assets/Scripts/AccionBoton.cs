@@ -49,34 +49,78 @@ public class AccionBoton : MonoBehaviour
         }
     }
 
-    private void OnCollisionEnter2D(Collision2D collision)
-    {
-       // if (!collision.gameObject.CompareTag("Player") || !collision.gameObject.CompareTag("CajaFisicas")) return;
-        
+    
 
-        if (collision.gameObject.CompareTag("Player") || !collision.gameObject.CompareTag("CajaFisicas"))
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+
+
+        if (collision.gameObject.CompareTag("Player") || collision.gameObject.CompareTag("CajaFisicas"))
         {
             estaPresionado = true;
             //Vector2.MoveTowards(fisica.position, posicionFinal, velocity * Time.fixedDeltaTime);
         }
+
     }
 
-    private void OnCollisionExit2D(Collision2D collision)
+    private void OnTriggerExit2D(Collider2D collision)
     {
-        if (collision.gameObject.CompareTag("Player") || !collision.gameObject.CompareTag("CajaFisicas"))
+
+        if (collision.gameObject.CompareTag("Player") || collision.gameObject.CompareTag("CajaFisicas"))
         {
             estaPresionado = false;
-           
-        }
+
+                }
+
     }
 
+    private void OnTriggerStay2D(Collider2D collision)
+    {
+
+        if (collision.gameObject.CompareTag("Player") || collision.gameObject.CompareTag("CajaFisicas"))
+        {
+            estaPresionado = true;
+        }
+
+    }
+
+    //private void OnCollisionEnter2D(Collision2D collision)
+    //{
+    //   // if (!collision.gameObject.CompareTag("Player") || !collision.gameObject.CompareTag("CajaFisicas")) return;
+
+
+    //    if (collision.gameObject.CompareTag("Player") || collision.gameObject.CompareTag("CajaFisicas"))
+    //    {
+    //        estaPresionado = true;
+    //        //Vector2.MoveTowards(fisica.position, posicionFinal, velocity * Time.fixedDeltaTime);
+    //    }
+
+
+    //private void OnCollisionExit2D(Collision2D collision)
+    //{
+    //    if (collision.gameObject.CompareTag("Player") || collision.gameObject.CompareTag("CajaFisicas"))
+    //    {
+    //        estaPresionado = false;
+           
+    //    }
+    //}
+
+    //private void OnCollisionStay2D(Collision2D collision)
+    //{
+    //    if (collision.gameObject.CompareTag("Player") || collision.gameObject.CompareTag("CajaFisicas"))
+    //    {
+    //        estaPresionado = true;
+    //    }
+    //}
+
     // Update is called once per frame
-    void Update()
+    
+void Update()
     {
         
     }
 
-    private void FixedUpdate()
+    void FixedUpdate()
     {
         //Vector2 destino = estaBotonPresionado() ? posicionFinal : posicionInicial;
 
@@ -98,11 +142,13 @@ public class AccionBoton : MonoBehaviour
             destino = posicionInicial;
         }
 
-        //destino.x = posicionFinal.x;
+        destino.x = fisica.position.x;
 
         //fisica.MovePosition(Vector2.MoveTowards(fisica.position, destino, velocity * Time.fixedDeltaTime));
 
         moverse();
+
+        
 
     }
 
@@ -110,6 +156,9 @@ public class AccionBoton : MonoBehaviour
 
     //fisica.MovePosition(Vector2.MoveTowards(fisica.position, destino, velocity * Time.fixedDeltaTime));
 
+
     
 
 }
+
+

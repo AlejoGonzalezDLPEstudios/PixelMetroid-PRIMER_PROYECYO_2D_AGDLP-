@@ -51,5 +51,7 @@ public class AccionPuerta : MonoBehaviour
 
             fisica.MovePosition(Vector2.MoveTowards(fisica.position, destino, velocity * Time.fixedDeltaTime));
         }
+
+        Debug.Log($"Presionado: Inicial Y: {posicionInicial.y} | Final Y: {posicionFinal.y} | Actual Y: {fisica.position.y}");
     }
 }

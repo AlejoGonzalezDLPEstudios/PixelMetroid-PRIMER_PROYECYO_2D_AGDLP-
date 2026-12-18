@@ -69,6 +69,8 @@ public class MovimientoPlayer2dSaltoMetodo2 : MonoBehaviour
 
     [SerializeField, Min(1)] private int tiempoLimiteNvl = 100;
 
+    [SerializeField, Min(1)] private int tiempoSumadoColeccionable = 15;
+
     private float tiempoInicio;
     private float tiempoReal;
 
@@ -366,7 +368,15 @@ public class MovimientoPlayer2dSaltoMetodo2 : MonoBehaviour
             Debug.LogError("No se encontraron valores asignados en el canvas, por favor verifique e intentelo nuevamente...");
         }
     }
-    
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("PowerUp"))
+        {
+            tiempoLimiteNvl = tiempoLimiteNvl + tiempoSumadoColeccionable;
+        }
+    }
+
 
     private void FinJuego()
     {

@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-[RequireComponent(typeof(Rigidbody))]
+[RequireComponent(typeof(Rigidbody2D))]
 
 public class ControlEnemigo : MonoBehaviour
 {
@@ -18,6 +18,15 @@ public class ControlEnemigo : MonoBehaviour
     private SpriteRenderer renderizador;
 
     private Rigidbody2D fisica;
+
+
+    [Header("Colision Superior")]
+
+    [SerializeField] private Transform bolaColisionSuperior;
+    [SerializeField, Range(1, 10)] private int gananciaPuntuación = 5;
+    [SerializeField] private float fuerzaReboteJugador = 15f;
+
+    //private MovimientoPlayer2dSaltoMetodo2 jugador;
 
 
     private void Awake()
@@ -133,5 +142,45 @@ public class ControlEnemigo : MonoBehaviour
         {
             renderizador.flipX = true;
         }
+    }
+
+    private void dañoRecibidoDeJugador(MovimientoPlayer2dSaltoMetodo2 jugador) 
+    {
+        jugador.IncrementoPutuacion(gananciaPuntuación);
+
+
+        if (renderizador != null)
+        {
+            renderizador.color = Color.mediumVioletRed;            
+        }
+
+        fisica.simulated = false;
+        GetComponent<Collider2D>().enabled = false; 
+        
+        Destroy(gameObject, 0.30f);
+    }
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (!collision.CompareTag("BolaColisionInferiorJugador")) {  return; }
+
+        MovimientoPlayer2dSaltoMetodo2 jugador = collision.GetComponentInParent<MovimientoPlayer2dSaltoMetodo2>();
+        Rigidbody2D rigidJugador = collision.GetComponent<Rigidbody2D>();
+
+        if (jugador != null)
+        {
+            dañoRecibidoDeJugador(jugador);
+
+            if (rigidJugador != null)
+            {
+                rigidJugador.linearVelocity = new Vector2(rigidJugador.linearVelocity.x, fuerzaReboteJugador);
+            }
+            
+        }
+
+        //if (collision.CompareTag("BolaColisionInferiorJugador"))
+        //{
+        //    dañoRecibidoDeJugador();
+        //}
     }
 }

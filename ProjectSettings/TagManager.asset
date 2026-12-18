@@ -6,6 +6,7 @@ TagManager:
   tags:
   - PowerUp
   - CajaFisicas
+  - BolaColisionInferiorJugador
   layers:
   - Default
   - TransparentFX
